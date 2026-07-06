@@ -1,0 +1,6 @@
+{
+  "name": "RewardHub",
+  "description": "RewardHub is a complete rewarded activity web application where users earn virtual coins by completing videos, surveys, offers, and daily bonuses, and redeem them for real cash and cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

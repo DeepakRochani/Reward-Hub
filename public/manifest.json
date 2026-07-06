@@ -1,0 +1,22 @@
+{
+  "short_name": "RewardHub",
+  "name": "RewardHub - Earn and Redeem Virtual Coins",
+  "description": "Complete rewarded activities, watch videos, answer surveys, and earn coins to redeem for real cash and cards.",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/color/192/000000/gift--v1.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://img.icons8.com/color/512/000000/gift--v1.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#020617",
+  "theme_color": "#7c3aed",
+  "display": "standalone",
+  "orientation": "portrait"
+}
